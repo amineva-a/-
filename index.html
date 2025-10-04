@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Курс JavaScript</title>
+	<script>
+		// инициализация переменных
+		let name  = 'Василий';
+		let login = 'vasya123'; 
+		let age = '18';
+		let email = 'vasya123@mail.ru';
+
+		// Задание 1.8
+		let surname = "Петров";
+		let namee = "Алексей";
+		let patronymic = "Сергеевич";
+		let ocupation = "Преподаватель";
+		let degree = "Высшее";
+		let category = "Первая";
+		let education = "ФГБОУ ВО МГТУ им. Г. И. Носова";
+		let discipline = "Литература";
+		let note = "Несмотря на свой возраст и консервативные взгляды, умеет находить общий язык со студентами. Его рассказы о писателях увлекательнее любого романа";
+	</script>
+</head>
+
+<body>
+	
+	<header>
+		<h1 align = "center">Введение в JavaScript</h1>
+	</header>
+	
+	<div class="content">
+		<script>
+			// Задание 1.6
+			document.write("<h1>Зимнее утро</h1>");
+			document.write("<h3>Александр Сергеевич Пушкин</h3>");
+			document.write("Мороз и солнце; день чудесный!<br>");
+			document.write("Еще ты дремлешь, друг прелестный —<br>");
+			document.write("Пора, красавица, проснись:<br>");
+			document.write("Открой сомкнуты негой взоры<br>");
+			document.write("Навстречу северной Авроры,<br>");
+			document.write("Звездою севера явись!<br>");
+		
+			// выведем значения переменных
+			console.log("Исходные значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+			
+			// переопределим значения переменных
+			name = 'Анна';
+			login = 'anyta987';
+			age = '17';
+			email = 'anyta987@mail.ru';
+			
+			// выведем новые значения переменных
+			console.log("Новые значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+
+			// Задание 1.8
+			document.write("<h3>" + surname + " ");
+			document.write(namee + " ");
+			document.write(patronymic + "</h3>");
+			document.write("<i>Должность: </i>" + ocupation + "<br>");
+			document.write("<i>Уровень образования: </i>" + degree + "<br>");
+			document.write("<i>Категория: </i>" + category + "<br>");
+			document.write("<i>Образование: </i>" + education + "<br>");
+			document.write("<i>Дисциплина: </i>" + discipline + "<br>");
+			document.write("<i>Примечание: </i>" + note);
+		</script>
+	</div>
+
+</body>
+</html>
